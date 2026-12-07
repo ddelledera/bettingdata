@@ -1,5 +1,5 @@
 {
- "partite_valutate": 4053,
+ "partite_valutate": 4068,
  "1x2": {
   "log_loss": {
    "modello": 0.984,
@@ -19,45 +19,45 @@
    },
    {
     "fascia": "10%-20%",
-    "n": 1645,
+    "n": 1651,
     "prevista": 0.16,
-    "reale": 0.151
+    "reale": 0.15
    },
    {
     "fascia": "20%-30%",
-    "n": 4752,
+    "n": 4774,
     "prevista": 0.252,
-    "reale": 0.259
+    "reale": 0.258
    },
    {
     "fascia": "30%-40%",
-    "n": 2062,
+    "n": 2065,
     "prevista": 0.344,
     "reale": 0.328
    },
    {
     "fascia": "40%-50%",
-    "n": 1390,
-    "prevista": 0.448,
+    "n": 1396,
+    "prevista": 0.449,
     "reale": 0.454
    },
    {
     "fascia": "50%-60%",
-    "n": 1017,
+    "n": 1021,
     "prevista": 0.545,
-    "reale": 0.524
+    "reale": 0.525
    },
    {
     "fascia": "60%-70%",
-    "n": 634,
+    "n": 637,
     "prevista": 0.644,
-    "reale": 0.688
+    "reale": 0.689
    },
    {
     "fascia": "70%-80%",
-    "n": 280,
+    "n": 281,
     "prevista": 0.744,
-    "reale": 0.75
+    "reale": 0.751
    },
    {
     "fascia": "80%-90%",
@@ -100,36 +100,36 @@
   "scommesse_modello": [
    {
     "fascia_ev": "+0% / +5%",
-    "scommesse": 1234,
-    "vinte": 0.327,
-    "roi": -0.062,
+    "scommesse": 1235,
+    "vinte": 0.326,
+    "roi": -0.063,
     "clv_medio": -0.05
    },
    {
     "fascia_ev": "+5% / +10%",
-    "scommesse": 849,
-    "vinte": 0.302,
-    "roi": -0.097,
+    "scommesse": 850,
+    "vinte": 0.301,
+    "roi": -0.098,
     "clv_medio": -0.053
    },
    {
     "fascia_ev": "+10% / +25%",
-    "scommesse": 1308,
-    "vinte": 0.251,
-    "roi": -0.151,
+    "scommesse": 1319,
+    "vinte": 0.252,
+    "roi": -0.152,
     "clv_medio": -0.069
    },
    {
     "fascia_ev": "oltre +25%",
-    "scommesse": 802,
+    "scommesse": 804,
     "vinte": 0.193,
-    "roi": -0.127,
+    "roi": -0.129,
     "clv_medio": -0.069
    }
   ],
   "totale_modello": {
-   "scommesse": 4193,
-   "roi": -0.109
+   "scommesse": 4208,
+   "roi": -0.111
   },
   "scommesse_miscela": [
    {
@@ -167,9 +167,9 @@
   "calibrazione": [
    {
     "fascia": "20%-30%",
-    "n": 119,
-    "prevista": 0.27,
-    "reale": 0.37
+    "n": 120,
+    "prevista": 0.271,
+    "reale": 0.367
    },
    {
     "fascia": "30%-40%",
@@ -179,21 +179,21 @@
    },
    {
     "fascia": "40%-50%",
-    "n": 1059,
+    "n": 1062,
     "prevista": 0.454,
-    "reale": 0.485
+    "reale": 0.486
    },
    {
     "fascia": "50%-60%",
-    "n": 1361,
+    "n": 1368,
     "prevista": 0.55,
     "reale": 0.564
    },
    {
     "fascia": "60%-70%",
-    "n": 777,
+    "n": 781,
     "prevista": 0.641,
-    "reale": 0.609
+    "reale": 0.608
    },
    {
     "fascia": "70%-80%",
@@ -211,36 +211,36 @@
   "scommesse_modello": [
    {
     "fascia_ev": "+0% / +5%",
-    "scommesse": 948,
+    "scommesse": 949,
     "vinte": 0.507,
-    "roi": -0.044,
+    "roi": -0.045,
     "clv_medio": -0.05
    },
    {
     "fascia_ev": "+5% / +10%",
-    "scommesse": 660,
+    "scommesse": 662,
     "vinte": 0.471,
     "roi": -0.085,
     "clv_medio": -0.05
    },
    {
     "fascia_ev": "+10% / +25%",
-    "scommesse": 838,
-    "vinte": 0.437,
-    "roi": -0.107,
+    "scommesse": 844,
+    "vinte": 0.435,
+    "roi": -0.111,
     "clv_medio": -0.055
    },
    {
     "fascia_ev": "oltre +25%",
-    "scommesse": 232,
-    "vinte": 0.44,
-    "roi": 0.037,
+    "scommesse": 233,
+    "vinte": 0.438,
+    "roi": 0.033,
     "clv_medio": -0.043
    }
   ],
   "totale_modello": {
-   "scommesse": 2678,
-   "roi": -0.067
+   "scommesse": 2688,
+   "roi": -0.069
   }
  },
  "goal_no_goal": {
@@ -253,25 +253,25 @@
    },
    {
     "fascia": "30%-40%",
-    "n": 313,
+    "n": 314,
     "prevista": 0.368,
-    "reale": 0.454
+    "reale": 0.452
    },
    {
     "fascia": "40%-50%",
-    "n": 1226,
+    "n": 1230,
     "prevista": 0.456,
-    "reale": 0.518
+    "reale": 0.52
    },
    {
     "fascia": "50%-60%",
-    "n": 1733,
+    "n": 1740,
     "prevista": 0.549,
-    "reale": 0.56
+    "reale": 0.559
    },
    {
     "fascia": "60%-70%",
-    "n": 713,
+    "n": 716,
     "prevista": 0.635,
     "reale": 0.603
    },
@@ -736,7 +736,7 @@
     },
     {
      "gruppo": "2026-27",
-     "partite": 578,
+     "partite": 593,
      "con_pinnacle": 0,
      "copertura": 0.0
     }
@@ -750,9 +750,9 @@
     },
     {
      "gruppo": "La Liga",
-     "partite": 883,
+     "partite": 886,
      "con_pinnacle": 561,
-     "copertura": 0.635
+     "copertura": 0.633
     },
     {
      "gruppo": "Ligue 1",
@@ -762,15 +762,15 @@
     },
     {
      "gruppo": "Premier League",
-     "partite": 871,
+     "partite": 881,
      "con_pinnacle": 584,
-     "copertura": 0.67
+     "copertura": 0.663
     },
     {
      "gruppo": "Serie A",
-     "partite": 881,
+     "partite": 883,
      "con_pinnacle": 571,
-     "copertura": 0.648
+     "copertura": 0.647
     }
    ],
    "per_mese": [
@@ -914,20 +914,26 @@
     },
     {
      "gruppo": "2026-11",
-     "partite": 162,
+     "partite": 165,
+     "con_pinnacle": 0,
+     "copertura": 0.0
+    },
+    {
+     "gruppo": "2026-12",
+     "partite": 12,
      "con_pinnacle": 0,
      "copertura": 0.0
     }
    ],
    "favorita_media": {
     "con_pinnacle": 0.525,
-    "senza_pinnacle": 0.519
+    "senza_pinnacle": 0.52
    }
   }
  },
  "periodo": {
   "da": "2024-08-15",
-  "a": "2026-11-29"
+  "a": "2026-12-03"
  },
- "generato": "2026-11-30T15:07:20.284710+00:00"
+ "generato": "2026-12-07T14:58:29.992468+00:00"
 }
